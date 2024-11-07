@@ -1,0 +1,1 @@
+https://simeunseo.notion.site/Husky-12e599a6f0d2812e82ddcd86d4bd6b58?pvs=4
