@@ -1,1 +1,0 @@
-https://simeunseo.notion.site/Pull-Request-Label-12e599a6f0d2818f81f3c118e668b407?pvs=4
