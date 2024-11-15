@@ -34,6 +34,13 @@
 * [nest js 환경변수 세팅](https://simeunseo.notion.site/nest-js-19f20434324f4021bf34b89e9ef2be71?pvs=4)
 * [Tanstack Router로 공통 레이아웃을 가진 중첩 페이지 라우터 구현하기](https://simeunseo.notion.site/Tanstack-Router-136599a6f0d280f9af53ed949671e6bf?pvs=4)
 * [경로에 따라 Header 조건부 처리하기 - useLocation과 useRouter의 차이](https://simeunseo.notion.site/Header-useLocation-useRouter-136599a6f0d280dd963adaa9ff33278d?pvs=4)
+* [사용자 인증 구현 (passport-local, passport Jwt, Global-guard)](https://simeunseo.notion.site/passport-local-passport-Jwt-Global-guard-58bd1804238b43f8aac2f57238f4ea06?pvs=4)
+* [공통 컴포넌트를 나누는 기준](https://simeunseo.notion.site/139599a6f0d2806b85cdcaefe62ec4ee?pvs=4)
+* [Ticle 목록 + 상세](https://simeunseo.notion.site/Ticle-77ee23c4dc054e6db362140df2012938?pvs=4)
+* [Nginx 설정 (Feat. HTTPS)](https://simeunseo.notion.site/Nginx-Feat-HTTPS-620730e2f63b49e59843859512c31e90?pvs=4)
+* [Mediasoup 통신 과정](https://simeunseo.notion.site/Mediasoup-83f31d20cb9940ca96d205818ca2eb8d?pvs=4)
+
+
 
 </details>
 
@@ -54,6 +61,9 @@
 * [Mediasoup - 동작방식 정리](https://simeunseo.notion.site/Mediasoup-71266cbbac63466fb8acb3f41bb65338?pvs=4)
 * [MediaSoup](https://simeunseo.notion.site/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=4)
 * [WebRTC](https://simeunseo.notion.site/WebRTC-8c90ccf49d7c4ec5894222aeeb6de5a4?pvs=4)
+* [Tailwind CSS 더 잘쓰기](https://simeunseo.notion.site/Tailwind-CSS-138599a6f0d28093aea0f8982e1c7ddc?pvs=4)
+* [mediasoup 통신 로직 정리](https://simeunseo.notion.site/mediasoup-13d599a6f0d2806cb58bfd74a46bfee4?pvs=4)
+
 
 </details>
 
@@ -61,6 +71,5 @@
 <summary>💭 회고</summary>
 
 * [1주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
-
 * [2주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 </details>
