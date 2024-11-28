@@ -76,4 +76,5 @@
 * [1주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 * [2주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 * [3주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+* [4주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 </details>
