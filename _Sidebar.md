@@ -78,3 +78,18 @@
 * [3주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 * [4주차 팀 회고](https://github.com/boostcampwm-2024/web21-TICLE/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 </details>
+
+<details>
+<summary>📆 회의록</summary>
+
+* [전체 10/23 킥오프](https://www.figma.com/board/fXhdsFkSVhC2NhRP0iEHru/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-9%EA%B8%B0-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Web21-%ED%82%A5%EC%98%A4%ED%94%84?node-id=0-1&t=wiYpAddDU3JXwOb6-1)
+* [전체 10/25 기획 및 초기 세팅](https://simeunseo.notion.site/12e599a6f0d2815c89ace7131c156928?pvs=4)
+* [전체 10/28 기획 및 초기 세팅](https://simeunseo.notion.site/12e599a6f0d281a1a0bff292949db466?pvs=4)
+* [전체 10/29 기획 구체화 및 백로그 작성](https://simeunseo.notion.site/12e599a6f0d28185b023f71f6e9f4dc6?pvs=4)
+* [전체 10/30 와이어프레임 작성](https://simeunseo.notion.site/08782223364d406288749db14cd2f755?pvs=4)
+* [전체 10/30 기획변경](https://simeunseo.notion.site/_-copy-3-md-12f599a6f0d2800d8f8bff4b07b958c3?pvs=4)
+* [ / ]()
+* [ / ]()
+
+
+</details>
