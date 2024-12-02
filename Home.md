@@ -1,8 +1,7 @@
 <div align='center'>
 <h1>TICLE</h1>
 <h3>실시간 지식 공유 플랫폼</h3>
-<br/>
-<br/>
+
 <img width="600" alt="메인 배너" src="https://github.com/user-attachments/assets/eb4c89c8-6870-4114-bddc-796b51bd7163">
 <br/>
 
