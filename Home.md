@@ -75,3 +75,32 @@ FE
 - [form validation 로직을 zod로 관리해보자](https://simeunseo.notion.site/form-validation-zod-140599a6f0d280f8a4e5f82d203b189d?pvs=4)
 - [로그인 후 페이지 리다이렉션 구현하기](https://simeunseo.notion.site/14c599a6f0d280619c0af1d41aad64d0?pvs=4)
 - [활성화자에 대한 하이라이팅 보여주기](https://simeunseo.notion.site/150599a6f0d28092bc6acafc623ff83c?pvs=4)
+
+## 황성하 <td align="center"><a href="https://github.com/Fixtar">@Fixtar</a></td>
+
+BE
+
+<td align="center"><img src="https://avatars.githubusercontent.com/u/58902013?v=4" width="100" height="100" /></td>
+
+### 담당작업
+
+- Mediasoup 구현
+- 티클 API구현
+- NestJS 생명주기를 활용한 검증, 로깅 및 응답 형식 표준화
+
+### 배우고 느낀점
+
+- 기술 문서가 중요하다는 것을 배웠습니다. NestJS의 Interceptor를 알지 못한 채 응답 형식을 Static 방식으로 정의하려 했고, 코드 리뷰에서 수정 요청을 받았습니다. 이후 NestJS 문서를 읽고 나서야 Interceptor를 이해하고 올바르게 적용할 수 있었습니다. 새로운 기술을 접할 때 문서를 충분히 이해하고 활용하는 것이 중요하다는 것을 배웠습니다.
+- 협업 방식에는 정답이 없다고 느꼈습니다. MediaSoup 관련 페어 프로그래밍을 진행하며 단기적으로는 생산성이 떨어졌지만, 팀원 모두가 복잡한 로직을 이해하게 되었습니다. 그 결과 기능 확장과 개선 과정에서 의사소통이 원활해졌고 장기적으로는 생산성이 높아졌다고 느꼈습니다.
+- React의 기본 동작 과정을 학습할 필요성을 느꼈습니다. React에 대한 이해가 부족해 에러를 분석하거나 클라이언트 요구에 맞는 응답 형식을 설계하는 데 어려움이 있었습니다. 앞으로는 React 기본 동작 정도는 학습하여 활용하면 좋을 것 같습니다.
+
+### 핵심 기술문서, 학습정리
+
+- [NestJs 요청 생명주기]
+([https://simeunseo.notion.site/NestJS-97e7afb9830043e987f23b67ec4a8b90?pvs=4](https://www.notion.so/NestJS-97e7afb9830043e987f23b67ec4a8b90?pvs=21))
+- [MediaSoup이란?]
+([https://simeunseo.notion.site/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=4](https://www.notion.so/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=21))
+- [Zod를 이용한 유효성 검사]
+([https://simeunseo.notion.site/Zod-f0da50b495144c72b8cdf352475b8614?pvs=4](https://www.notion.so/Zod-f0da50b495144c72b8cdf352475b8614?pvs=21))
+- [NCP 에서 VPC 환경 구성하기]
+()
