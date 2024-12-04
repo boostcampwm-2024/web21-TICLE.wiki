@@ -104,9 +104,10 @@ BE
 
 ### 담당작업
 
-- 사용자 인증 로직
-- 음성 저장
 - Mediasoup 구현
+- 사용자 인증 로직 
+- 음성 저장 
+
 
 ### 배우고 느낀점
 
@@ -116,7 +117,7 @@ BE
 ### 핵심 기술문서, 학습정리
 
 - [사용자 인증 구현](https://www.notion.so/passport-local-passport-Jwt-Global-guard-58bd1804238b43f8aac2f57238f4ea06?pvs=4)
-
+- [mediasoup + ffmpeg을 활용한 음성저장](https://simeunseo.notion.site/mediasoup-ffmpeg-4668724ddc4c4ec484c4e2551a11f577?pvs=4)
 ## 이지은    <td align="center"><a href="https://github.com/Jieun1ee">@Jieun1ee</a></td>
 BE 
 
