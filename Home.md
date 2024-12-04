@@ -96,3 +96,23 @@
     <td align="center">Web BE</td>
 </tr>
 </table>
+
+## 노종빈     <td align="center"><a href="https://github.com/begong313">@begong313</a></td>
+BE
+
+<td align="center"><img src="https://avatars.githubusercontent.com/u/95959567?v=4" width="100" height="100" /></td>
+
+### 담당작업
+
+- 사용자 인증 로직
+- 음성 저장
+- Mediasoup 구현
+
+### 배우고 느낀점
+
+- 팀원 모두가 잘 모르는 분야를 도전하여 어려움이 있었지만, 함께 학습하고, 공유하고, 시도하면서 팀원 모두가 많은 성장 할 수 있는 프로젝트 였다고 생각합니다.
+- 진행과정, 일정, 협업방식 등이 체계적인 프로젝트는 어떤것인지 이번 프로젝트를 통해 깨달았습니다!
+
+### 핵심 기술문서, 학습정리
+
+- [사용자 인증 구현](https://www.notion.so/passport-local-passport-Jwt-Global-guard-58bd1804238b43f8aac2f57238f4ea06?pvs=4)
