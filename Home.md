@@ -96,11 +96,7 @@ BE
 
 ### 핵심 기술문서, 학습정리
 
-- [NestJs 요청 생명주기]
-([https://simeunseo.notion.site/NestJS-97e7afb9830043e987f23b67ec4a8b90?pvs=4](https://www.notion.so/NestJS-97e7afb9830043e987f23b67ec4a8b90?pvs=21))
-- [MediaSoup이란?]
-([https://simeunseo.notion.site/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=4](https://www.notion.so/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=21))
-- [Zod를 이용한 유효성 검사]
-([https://simeunseo.notion.site/Zod-f0da50b495144c72b8cdf352475b8614?pvs=4](https://www.notion.so/Zod-f0da50b495144c72b8cdf352475b8614?pvs=21))
-- [NCP 에서 VPC 환경 구성하기]
-()
+- [NestJs 요청 생명주기](https://www.notion.so/NestJS-97e7afb9830043e987f23b67ec4a8b90?pvs=21)
+- [MediaSoup이란?](https://www.notion.so/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=21)
+- [Zod를 이용한 유효성 검사](https://www.notion.so/Zod-f0da50b495144c72b8cdf352475b8614?pvs=21)
+- [NCP 에서 VPC 환경 구성하기]()
