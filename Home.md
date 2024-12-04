@@ -4,98 +4,7 @@
 
 <img width="600" alt="메인 배너" src="https://github.com/user-attachments/assets/eb4c89c8-6870-4114-bddc-796b51bd7163">
 <br/>
-
-<div style='display:flex; flex-direction:column; width:100%; padding-top:30px;'>
-<a href='https://ticle.live/'>
-<img src='https://github.com/user-attachments/assets/a3c42d03-5fc7-4ca3-b91f-38f577a9f28a' height='60' alt='TICLE 바로가기'/>
-</a>    
-<div style='display:flex; width:100%; justify-content:center;'>
-<a href='https://www.notion.so/simeunseo/9-Ticle-12e599a6f0d2804682ccd2251248a435?pvs=4'>
-<img src='https://github.com/user-attachments/assets/ea949b3f-dedd-4440-8c8a-3e41cac51926' height='50' alt='팀 노션'/>
-</a>
-<a href='https://github.com/boostcampwm-2024/web21-TICLE/wiki'>
-<img src='https://github.com/user-attachments/assets/78aee282-c6f6-460c-a79a-6d781cee23f5' height='50' alt='위키'/>
-</a>
-<a href='https://github.com/orgs/boostcampwm-2024/projects/82/views/7'>
-<img src='https://github.com/user-attachments/assets/4a618f25-dadd-4eda-90ec-986cd82627c9' height='50' alt='백로그'/>
-</a>
 </div>
-
-<div style='display:flex; width:100%; justify-content:center;'>
-<a href='https://www.figma.com/design/nw74detTvjXGrDP2cfdmwp/TICLE-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=10-4&t=TD0V9ro7hamDQ94I-1'>
-<img src='https://github.com/user-attachments/assets/f64c1fe5-d239-44ca-a174-dbed6fc34f78' height='50' alt='피그마'/>
-</a>
-<a href='https://673a0cccd15a760db778c591-ttyfhdnavn.chromatic.com/'>
-<img src='https://github.com/user-attachments/assets/fba7df6a-481c-4a99-904d-22b21a728ecc' height='50' alt='스토리북'/>
-</a>
-</div>
-</div>
-
-</div>
-
-<h1 id='기획_의도'>💭 기획 의도</h1>
-
-> "부스트캠프의 **기술 공유** 시간이 참 좋은데, 시간이 한정적이다..."
-
-> "**시간에 구애받지 않고 누구나** 지식을 나눌 수 있는 플랫폼이 있다면 어떨까?"
-
-> "준일님의 글쓰기 클래스처럼, 캠퍼들도 **각자의 전문성과 경험을 더욱 자유롭게 공유**할 수 있다면 좋지 않을까?"
-
-#### ➡️ 누구나, 언제든, 자유롭게 개설하고 참여하는 실시간 지식공유 플랫폼 **TICLE**❗️
-
-<h1 id='핵심_목표'>🎯 핵심 목표</h1>
-
-1️⃣ 실시간으로 발표자와 참여자가 즉각적인 피드백과 질문이 가능한 **양방향 소통 환경**
-
-2️⃣ 모든 참여자가 **카메라, 마이크, 화면 공유**를 제어하고 활용할 수 있는 환경
-
-3️⃣ **다수의 참여자가 동시에 접속**하여 최대한 많은 사람에게 지식 공유를 할 수 있는 안정적인 환경
-
-<h1 id='시스템_아키텍처'>🖧 시스템 아키텍처</h1>
-
-![Cloudcraft Image (4)](https://github.com/user-attachments/assets/1e5874ee-2485-4e89-90a0-cebb47621c77)
-
-<h1 id='기술_스택'>🧑‍💻 기술 스택</h1>
-
-| 분야       | 기술                                                                                                                                                                                                                                                                                                                                                                 |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 공통       | ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)                                                                                                                                            |
-| 프론트엔드 | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) |
-| 백엔드     | ![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)                                                          |
-| 데브옵스   | ![GitHub Actions](https://img.shields.io/badge/githubactions-FF4438?style=for-the-badge&logo=githubactions&logoColor=white) ![Turborepo](https://img.shields.io/badge/turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white) ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)                     |
-
-<h1 id='팀원_소개'>🏠 팀원 소개</h1>
-
-<table width="100%">
-<tr>
-    <td width="20%" align="center"><b>지석호</b></td>
-    <td width="20%" align="center"><b>심은서</b></td>
-    <td width="20%" align="center"><b>노종빈</b></td>
-    <td width="20%" align="center"><b>이지은</b></td>
-    <td width="20%" align="center"><b>황성하</b></td>
-</tr>
-<tr>
-    <td align="center"><img src="https://avatars.githubusercontent.com/u/60173534?v=4" width="100" height="100" /></td>
-    <td align="center"><img src="https://avatars.githubusercontent.com/u/55528304?v=4" width="100" height="100" /></td>
-    <td align="center"><img src="https://avatars.githubusercontent.com/u/95959567?v=4" width="100" height="100" /></td>
-    <td align="center"><img src="https://avatars.githubusercontent.com/u/112913242?v=4" width="100" height="100" /></td>
-    <td align="center"><img src="https://avatars.githubusercontent.com/u/58902013?v=4" width="100" height="100" /></td>
-</tr>
-<tr>
-    <td align="center"><a href="https://github.com/seoko97">@seoko97</a></td>
-    <td align="center"><a href="https://github.com/simeunseo">@simeunseo</a></td>
-    <td align="center"><a href="https://github.com/begong313">@begong313</a></td>
-    <td align="center"><a href="https://github.com/Jieun1ee">@Jieun1ee</a></td>
-    <td align="center"><a href="https://github.com/Fixtar">@Fixtar</a></td>
-</tr>
-<tr>
-    <td align="center">Web FE·BE</td>
-    <td align="center">Web FE</td>
-    <td align="center">Web BE</td>
-    <td align="center">Web BE</td>
-    <td align="center">Web BE</td>
-</tr>
-</table>
 
 ## 노종빈     <td align="center"><a href="https://github.com/begong313">@begong313</a></td>
 BE
@@ -139,3 +48,30 @@ BE
 - [WebRTC](https://simeunseo.notion.site/WebRTC-8c90ccf49d7c4ec5894222aeeb6de5a4?pvs=4)
 - [Redis 학습정리](https://simeunseo.notion.site/Redis-33d3852aeb6d40b28d19d34f4701c5d9?pvs=4)
 - [Clova Speech & Clova Studio api 연결](https://simeunseo.notion.site/clova-speech-clova-studio-ec1a9813b5a74439b32186b4fc5f8450?pvs=4)
+
+## 심은서     <td align="center"><a href="https://github.com/simeunseo">@simeunseo</a></td>
+
+FE
+
+<td align="center"><img src="[https://avatars.githubusercontent.com/u/55528304?v=4](https://avatars.githubusercontent.com/u/95959567?v=4)" width="100" height="100" /></td>
+
+### 주요 담당 작업
+
+- 공통 컴포넌트 시스템 및 스토리북
+- 라우팅 및 인증 관리
+- 티클 목록, 상세, 개설, 대시보드 구현
+- 비디오 페이지네이션 구조 및 고정 기능 구현
+- Mediasoup 로직 구현
+
+### 배우고 느낀 점
+
+- 공통 컴포넌트에 대해 고민하면서 좋은 컴포넌트는 '사용하기 편한' 컴포넌트여야 한다는 결론을 내렸습니다. UI의 재사용성을 높이되 무리한 통합은 피하고, 스타일링 로직만 분리하는 등 적절한 수준의 추상화를 찾는 것이 좋은 컴포넌트를 만드는 길이라는 것을 배웠습니다.
+- Mediasoup 로직을 다함께 이해하고 구현해낸 과정이 가장 인상 깊습니다. 단순 UI뿐만 아니라 서버와의 통신 로직을 관리하고 적절히 분리하는 작업이 프론트엔드 개발자의 중요한 역할이라는 점을 깨닫는 계기였습니다.
+- 백엔드에 대한 이해가 부족하다는 아쉬움을 바탕으로, 유저 정보 조회 API를 직접 구현해보는 도전을 했습니다. 한 번 알고나니 백엔드에서 연관된 테이블을 어떻게 활용하여 데이터를 뽑아내는지 이해할 수 있었습니다. 또한 이후 클라이언트 측에서 받아오는 데이터에 문제가 있을 때 직접 백엔드 코드를 뜯어보며 디버깅을 할 수 있었습니다 😆
+
+### 핵심 기술문서, 학습정리
+
+- [공통 컴포넌트를 나누는 기준](https://simeunseo.notion.site/139599a6f0d2806b85cdcaefe62ec4ee?pvs=4)
+- [form validation 로직을 zod로 관리해보자](https://simeunseo.notion.site/form-validation-zod-140599a6f0d280f8a4e5f82d203b189d?pvs=4)
+- [로그인 후 페이지 리다이렉션 구현하기](https://simeunseo.notion.site/14c599a6f0d280619c0af1d41aad64d0?pvs=4)
+- [활성화자에 대한 하이라이팅 보여주기](https://simeunseo.notion.site/150599a6f0d28092bc6acafc623ff83c?pvs=4)
