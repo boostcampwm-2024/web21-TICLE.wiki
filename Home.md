@@ -116,3 +116,25 @@ BE
 ### 핵심 기술문서, 학습정리
 
 - [사용자 인증 구현](https://www.notion.so/passport-local-passport-Jwt-Global-guard-58bd1804238b43f8aac2f57238f4ea06?pvs=4)
+
+## 이지은    <td align="center"><a href="https://github.com/Jieun1ee">@Jieun1ee</a></td>
+BE 
+
+<td align="center"><img src="https://avatars.githubusercontent.com/u/112913242?v=4" width="100" height="100" /></td>
+
+### 담당작업
+
+- Mediasoup 구현
+- Api 구현
+- Clova Speech & Clova Studio api 연결
+
+### 배우고 느낀점
+
+- 
+- 
+
+### 핵심 기술문서, 학습정리
+
+- [WebRTC](https://simeunseo.notion.site/WebRTC-8c90ccf49d7c4ec5894222aeeb6de5a4?pvs=4)
+- [Redis 학습정리](https://simeunseo.notion.site/Redis-33d3852aeb6d40b28d19d34f4701c5d9?pvs=4)
+- [Clova Speech & Clova Studio api 연결](https://simeunseo.notion.site/clova-speech-clova-studio-ec1a9813b5a74439b32186b4fc5f8450?pvs=4)
