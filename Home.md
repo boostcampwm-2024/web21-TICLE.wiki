@@ -53,7 +53,7 @@ BE
 
 FE
 
-<td align="center"><img src="[https://avatars.githubusercontent.com/u/55528304?v=4](https://avatars.githubusercontent.com/u/95959567?v=4)" width="100" height="100" /></td>
+<td align="center"><img src="https://avatars.githubusercontent.com/u/55528304?v=4" width="100" height="100" /></td>
 
 ### 주요 담당 작업
 
