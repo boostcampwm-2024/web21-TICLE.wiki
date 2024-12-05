@@ -127,4 +127,4 @@ FE/BE
 - [Mediasoup 통신 과정](https://simeunseo.notion.site/Mediasoup-83f31d20cb9940ca96d205818ca2eb8d?pvs=4)
 - [Toast Message를 직접 구현해보자](https://simeunseo.notion.site/Toast-Message-759b2650191f4402a6574dc13ff9ee89?pvs=4)
 - [스트리밍을 최적화 해보자](https://simeunseo.notion.site/14a599a6f0d2800cb40add7d399525aa?pvs=4)
-- [네트워크 상태에 따른 스트림 수신 품질 변경](https://simeunseo.notion.site/5d4f6f4ab2124d19940e21e19ac3f04b?pvs=4)
+- [네트워크 상태에 따른 스트림 품질 변경](https://simeunseo.notion.site/5d4f6f4ab2124d19940e21e19ac3f04b?pvs=4)
