@@ -6,7 +6,8 @@
 <br/>
 </div>
 
-## 노종빈     <td align="center"><a href="https://github.com/begong313">@begong313</a></td>
+## 노종빈 <td align="center"><a href="https://github.com/begong313">@begong313</a></td>
+
 BE
 
 <td align="center"><img src="https://avatars.githubusercontent.com/u/95959567?v=4" width="100" height="100" /></td>
@@ -14,9 +15,8 @@ BE
 ### 담당작업
 
 - Mediasoup 구현
-- 사용자 인증 로직 
-- 음성 저장 
-
+- 사용자 인증 로직
+- 음성 저장
 
 ### 배우고 느낀점
 
@@ -27,8 +27,10 @@ BE
 
 - [사용자 인증 구현](https://www.notion.so/passport-local-passport-Jwt-Global-guard-58bd1804238b43f8aac2f57238f4ea06?pvs=4)
 - [mediasoup + ffmpeg을 활용한 음성저장](https://simeunseo.notion.site/mediasoup-ffmpeg-4668724ddc4c4ec484c4e2551a11f577?pvs=4)
-## 이지은    <td align="center"><a href="https://github.com/Jieun1ee">@Jieun1ee</a></td>
-BE 
+
+## 이지은 <td align="center"><a href="https://github.com/Jieun1ee">@Jieun1ee</a></td>
+
+BE
 
 <td align="center"><img src="https://avatars.githubusercontent.com/u/112913242?v=4" width="100" height="100" /></td>
 
@@ -49,7 +51,7 @@ BE
 - [Redis 학습정리](https://simeunseo.notion.site/Redis-33d3852aeb6d40b28d19d34f4701c5d9?pvs=4)
 - [Clova Speech & Clova Studio api 연결](https://simeunseo.notion.site/clova-speech-clova-studio-ec1a9813b5a74439b32186b4fc5f8450?pvs=4)
 
-## 심은서     <td align="center"><a href="https://github.com/simeunseo">@simeunseo</a></td>
+## 심은서 <td align="center"><a href="https://github.com/simeunseo">@simeunseo</a></td>
 
 FE
 
@@ -85,12 +87,12 @@ BE
 ### 담당작업
 
 - Mediasoup 구현
-- 티클 API구현
+- 티클 API 구현
 - NestJS 생명주기를 활용한 검증, 로깅 및 응답 형식 표준화
 
 ### 배우고 느낀점
 
-- 새로운 기술을 접할 때 문서를 충분히 이해하고 활용하는 것이 중요하다는 것을 배웠습니다. NestJS의 Interceptor를 알지 못한 채 응답 형식을 Static 방식으로 정의하려 했고, 코드 리뷰에서 수정 요청을 받았습니다. 이후 NestJS 문서를 읽고 나서야 Interceptor를 이해하고 올바르게 적용할 수 있었습니다. 
+- 새로운 기술을 접할 때 문서를 충분히 이해하고 활용하는 것이 중요하다는 것을 배웠습니다. NestJS의 Interceptor를 알지 못한 채 응답 형식을 Static 방식으로 정의하려 했고, 코드 리뷰에서 수정 요청을 받았습니다. 이후 NestJS 문서를 읽고 나서야 Interceptor를 이해하고 올바르게 적용할 수 있었습니다.
 - 협업 방식에는 정답이 없다고 느꼈습니다. MediaSoup 관련 페어 프로그래밍을 진행하며 단기적으로는 생산성이 떨어졌지만, 팀원 모두가 복잡한 로직을 이해하게 되었습니다. 그 결과 기능 확장과 개선 과정에서 의사소통이 원활해졌고 장기적으로는 생산성이 높아졌다고 느꼈습니다.
 - React의 기본 동작 과정을 학습할 필요성을 느꼈습니다. React에 대한 이해가 부족해 에러를 분석하거나 클라이언트 요구에 맞는 응답 형식을 설계하는 데 어려움이 있었습니다. 앞으로는 React 기본 동작 정도는 학습하여 활용하면 좋을 것 같습니다.
 
@@ -100,3 +102,29 @@ BE
 - [MediaSoup이란?](https://www.notion.so/MediaSoup-1b73d92a5c8c48efa29f1cb67971fe1d?pvs=21)
 - [Zod를 이용한 유효성 검사](https://www.notion.so/Zod-f0da50b495144c72b8cdf352475b8614?pvs=21)
 - [NCP 에서 VPC 환경 구성하기]()
+
+## 지석호 <td align="center"><a href="https://github.com/begong313">@seoko97</a></td>
+
+FE/BE
+
+<td align="center"><img src="https://avatars.githubusercontent.com/u/60173534?v=4" width="100" height="100" /></td>
+
+### 담당작업
+
+- CI/CD 구축
+- Mediasoup 구현
+- 비디오 페이지네이션 구조 개선
+- 스트림 수신 최적화
+- Toast Message Component 구현
+
+### 배우고 느낀점
+
+- WebRTC라는 전혀 모르는 기술을 학습하면서 문서화가 중요하다는 것을 다시 한 번 느꼈습니다. 내가 이해한 것을 글로 남기며 생각을 정리하고 어떻게 하면 다른 사람이 이해할 수 있을지 고민하며 자료를 정리하는 것이 중요하다는 것을 깨달았습니다.
+- 팀원들과 함께 공통 컴포넌트를 만들면서 컴포넌트의 재사용성과 확장성에 대해 고민하게 되었습니다. 컴포넌트를 만들 때 어떻게 하면 다른 곳에서도 재사용할 수 있을지, 어떻게 하면 확장성을 높일 수 있을지 고민하며 개발하게 되었습니다.
+
+### 핵심 기술문서, 학습정리
+
+- [Mediasoup 통신 과정](https://simeunseo.notion.site/Mediasoup-83f31d20cb9940ca96d205818ca2eb8d?pvs=4)
+- [Toast Message를 직접 구현해보자](https://simeunseo.notion.site/Toast-Message-759b2650191f4402a6574dc13ff9ee89?pvs=4)
+- [스트리밍을 최적화 해보자](https://simeunseo.notion.site/14a599a6f0d2800cb40add7d399525aa?pvs=4)
+- [네트워크 상태에 따른 스트림 수신 품질 변경](https://simeunseo.notion.site/5d4f6f4ab2124d19940e21e19ac3f04b?pvs=4)
